@@ -1,0 +1,2 @@
+# Set this to your own Supabase project reference (see `supabase link`).
+project_id = "your-project-ref"
